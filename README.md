@@ -28,7 +28,10 @@ A Next.js full-stack application featuring three distinct AI personas: Anshuman 
    Open http://localhost:3000 to view it in the browser.
 
 ## Deployment
-This app can easily be deployed on Vercel. Ensure `GEMINI_API_KEY` is added to your project's Environment Variables in Vercel settings.
+This app is deployed and live on Vercel:
+**[Live Project URL](https://persona-based-chatbot-gen-ai-1-fbfd.vercel.app/)**
+
+(If deploying yourself, ensure `GEMINI_API_KEY` is added to your project's Environment Variables in Vercel settings.)
 
 ## Documentation
 - Read `prompts.md` to understand the prompt engineering breakdown.
